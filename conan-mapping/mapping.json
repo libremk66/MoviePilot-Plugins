@@ -1,6 +1,6 @@
 {
 "source": "https://cloud.sbsub.com/data/data.json",
-"version": "29a13829",
+"version": "d44a426c",
 "note": "由 scripts/sync-conan-mapping.sh 定时生成，请勿手改",
 "mapping": {
 "1": 1,
@@ -1281,6 +1281,7 @@
 "1278": 1218,
 "1279": 1219,
 "1280": 1220,
-"1281": 1221
+"1281": 1221,
+"1282": 1222
 }
 }
